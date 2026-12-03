@@ -1,0 +1,19 @@
+{
+  "title": "Rewards × Reward-type scoped custom fields",
+  "subtitle": "E2E flow per request (UI -> Node -> sol-rewards-core -> DB) + relational model",
+  "description": "Reward-type scoping (redemptionTypeScope + REF_FIELD_REDEMPTION_TYPE_MAPPING) for custom and rich content fields: one E2E column per request, the relational model with joins and cardinality, and how each request reads / writes each table.",
+  "panels": [
+    {
+      "id": "open_items",
+      "label": "Open items",
+      "tone": "warning",
+      "empty": "No open items."
+    },
+    {
+      "id": "release_notes",
+      "label": "Behaviour changes (release notes)",
+      "tone": "info",
+      "empty": "No behaviour changes."
+    }
+  ]
+}

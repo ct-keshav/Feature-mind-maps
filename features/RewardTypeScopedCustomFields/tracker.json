@@ -1,0 +1,23 @@
+{
+  "open_items": [],
+  "release_notes": [
+    {
+      "title": "Reward type can no longer change on update (D6, V11)",
+      "status": "Planned",
+      "owner": "Integrations",
+      "issue": "Both reward PUTs reject a different redemptionType for every reward, upcoming ones included: HTTP 400 \"Redemption type cannot be changed\". Applies from the BE deploy."
+    },
+    {
+      "title": "Blank default rejected for mandatory CF / RC (D14, V12)",
+      "status": "Planned",
+      "owner": "Integrations",
+      "issue": "Mandatory fields need a non-blank default on create and update: 3021 (CF) or HTTP 400 (RC). Existing fields are untouched until their next save."
+    },
+    {
+      "title": "New 3038 on reward writes (V9, V10)",
+      "status": "Planned",
+      "owner": "Integrations",
+      "issue": "Sending a SPECIFIC custom field or rich content field that is not scoped to the reward's type fails with 3038 \"Field/s (x) not applicable for redemption type T\". An out-of-scope RC entry with isEnabled=false is dropped silently."
+    }
+  ]
+}
